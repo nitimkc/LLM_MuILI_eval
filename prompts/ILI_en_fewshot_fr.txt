@@ -1,0 +1,49 @@
+Your task is to classify a tweet to identify whether there is any presence of Influenza-Like-Illness or not. Carefully read the tweet and classify it into one of two categories:
+
+1. "sick": Use this classification when there is an indication that the author or someone they mention likely has a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+2. "general": Use this classification when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+Here are some examples:
+{ 
+"tweet": "le combot grippe + sinusite c'est vraiment pas cool" 
+"prediction": "sick"
+"explanation": "The author is mentioning combo of flu and sinisitus being not cool likely because he is experiencing it"
+}
+
+{ 
+"tweet": "La grippe aviaire détectée sur des goélands morts à #Dunkerque, une zone de contrôle établie URL URL"
+"prediction": "general"
+"explanation": "The flu is not affecting humans but sea gulls. Therefore, this is general category"
+}
+
+{ 
+"tweet": "Demain, début des cours à 14h. Merci la grippe et les profs qui l'attrapent !!" 
+"prediction": "sick"
+"explanation": "The author is mentioning thanks to the flu and that teachers who catch it indicating that flu is going around. This is sick category."
+}
+
+{ 
+"tweet": "@user Je ne crois pas à la fake news qui voudrait qu'on refuse les traitements parce qu'il y a un vaccin. Pour la grippe, il y a vaccin ET traitement. Et pour le tétanos, la polio, etc., il y a un vaccin parce qu'il n'y a pas de traitement."
+"prediction": "general"
+"explanation": "The author is mentioning that vaccine that prevent having COVID-19 or flu infection. But noone is currently indicated as being sick. There this is general category"
+}
+
+Before making your classification, think through your explanation considering the following:
+- Are there any explicit mentions of illness, symptoms, or diagnoses?
+- Does the context suggest a recent or ongoing illness?
+- Is the tweet about someone's current health status or a past event?
+
+Once you have your classification and reasoning, return a JSON format inside output html tags with the following keys:
+<output>
+{ 
+"tweet": "The original tweet text"
+"prediction": "Your classification ('sick' or 'general')"
+"explanation": "Your reasoning for the classification"
+}
+</output>
+
+Here is the tweet: {{TWEET}}
+
+Remember, only return JSON, no additional text.
+

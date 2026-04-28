@@ -1,0 +1,24 @@
+Your task is to classify a tweet to identify whether there is any presence of Influenza-Like-Illness or not. Carefully read the tweet and classify it into one of two categories:
+
+1. "sick": Use this classification when there is an indication that the author or someone they mention likely has a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+2. "general": Use this classification when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+Before making your classification, think through your explanation considering the following:
+- Are there any explicit mentions of illness, symptoms, or diagnoses?
+- Does the context suggest a recent or ongoing illness?
+- Is the tweet about someone's current health status or a past event?
+
+Once you have your classification and reasoning, return a JSON format inside output html tags with the following keys:
+<output>
+{ 
+"tweet": "The original tweet text"
+"prediction": "Your classification ('sick' or 'general')"
+"explanation": "Your reasoning for the classification"
+}
+</output>
+
+Here is the tweet: {{TWEET}}
+
+Remember, only return JSON, no additional text.
+

@@ -1,0 +1,13 @@
+Question: Classify the tweet as 0 if the tweet suggests someone currently experiencing or has just experienced symptoms related to Influenza-Like-Illness (ILI) or COVID-19 infection and as 1 otherwise. Also provide a reasoning behind your chosen classification category.
+
+tweet: <I took all the headache killing things so now the headache can die and I can go to sleep yeah?>
+category: 1
+reasoning: This is Not Related to ILI or COVID-19 Infection because the author took medicine for his headache, which by itself cannot be attributed to ILI or COVID-19
+
+tweet: <Good way to start the day with a headache and runny nose!. FML Oh Well have a good day all you beautiful people!>
+category: 0
+reasoning: This is Likely ILI or COVID-19 Infection because the author is experiencing two common sysmptoms of ILI - headache and runny nose
+
+tweet: <{text}>
+category: 
+reasoning: 

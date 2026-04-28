@@ -1,0 +1,145 @@
+Your task is to classify a tweet to identify whether there is any presence of Influenza-Like-Illness or not. Carefully read the tweet and classify it into one of two categories:
+
+1. "sick": Use this classification when there is an indication that the author or someone they mention likely has a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+2. "general": Use this classification when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+Here are some examples:
+{ 
+"tweet": "think ive got the flu😷🤢" 
+"prediction": "sick"
+"explanation": "The author thinks they have got flu and posts two emojis representing feeling sick"
+}
+
+{ 
+"tweet": "Had the flu jab  at like 5oclock and the dead arm has kicked in already 😳" 
+"prediction": "general"
+"explanation": "The author is not sick due to flu infection but rather experiencing sore arm due to getting a flu shot"
+}
+
+{ 
+"tweet": "A colleauge was sick at work yesterday and now I think I might come down with fever" 
+"prediction": "sick"
+"explanation": "The author's colleauge is sick. Also, the author thinks they might come down with fever soon"
+}
+
+{ 
+"tweet": "@user stomach flu...but it's negative, so either he overindulged in panettone or he overdid the festivities on the 31st"
+"prediction": "general"
+"explanation": "The author is experiencing stomach flu infection, not ILI or COVID-19 infection"
+}
+
+{ 
+"tweet": "El 2023 lo voy a empezar trabajando y con gripe. Lo siento Benito, te he fallado" 
+"prediction": "sick"
+"explanation": "The author is mentioning that he will start the new year 2023 working and with flu, indicating ILI"
+}
+
+{ 
+"tweet": "Ya tenemos gripe aviar en Argentina. Otro éxito de Alverso. Se van a disparar los alimentos."
+"prediction": "general"
+"explanation": "This author mentions bird flu, which usually doesn't infect humans and they have not mentioned if a human is infected. So this is general category"
+}
+
+{ 
+"tweet": "@user Todo parece indicar que me quedaré encerrado en casa y no iré con la familia, tengo una gripa mortal 😥… veré Pinocho en Netflix. 😞 algún remedio para la gripe?" 
+"prediction": "sick"
+"explanation": "The author is mentioning that they have severe ILI and intends to be at home watching Netflix and not seeing their family."
+}
+
+{ 
+"tweet": "@user No han vacunado a todos los mayores de la gripe? Les ponían la 4ª dosis y la de la gripe, a la vez, así si te sienta mal no sabes cuál de las 2 ha sido !"
+"prediction": "general"
+"explanation": "Th author is asking if the elderly have been vaccinated againt COVID-19 and influenza at the same time and if they get it still, we won't know which of the infection they have. This is general category as there is no mention of someone currently being sick due to ILI"
+}
+
+{ 
+"tweet": "le combot grippe + sinusite c'est vraiment pas cool" 
+"prediction": "sick"
+"explanation": "The author is mentioning combo of flu and sinisitus being not cool likely because he is experiencing it"
+}
+
+{ 
+"tweet": "La grippe aviaire détectée sur des goélands morts à #Dunkerque, une zone de contrôle établie URL URL"
+"prediction": "general"
+"explanation": "The flu is not affecting humans but sea gulls. Therefore, this is general category"
+}
+
+{ 
+"tweet": "Demain, début des cours à 14h. Merci la grippe et les profs qui l'attrapent !!" 
+"prediction": "sick"
+"explanation": "The author is mentioning thanks to the flu and that teachers who catch it indicating that flu is going around. This is sick category."
+}
+
+{ 
+"tweet": "@user Je ne crois pas à la fake news qui voudrait qu'on refuse les traitements parce qu'il y a un vaccin. Pour la grippe, il y a vaccin ET traitement. Et pour le tétanos, la polio, etc., il y a un vaccin parce qu'il n'y a pas de traitement."
+"prediction": "general"
+"explanation": "The author is mentioning that vaccine that prevent having COVID-19 or flu infection. But noone is currently indicated as being sick. There this is general category"
+}
+
+{ 
+"tweet": "Moin! Junge bin ich erkältet uff aber wird schon :)" 
+"prediction": "sick"
+"explanation": "The author is mentioning that he will be fine even though he still has cold indicating ILI infection"
+}
+
+{ 
+"tweet": "@user *niest* meine mum: allergie oder erkältet? er:allergie meine mum: gegen? er: Heuschrecken"
+"prediction": "general"
+"explanation": "The author is mentioning an infection due to allergy not due to flu. Therefore, this is general category"
+}
+
+{ 
+"tweet": "@user Ach, mist. Dann kriegst Du auch so richtig Antibiotika? Eine blöde Zeit, um erkältet zu sein. 😔 Musstest Du Dich testen lassen auf Covid? Gute Besserung und schnelle Genesung! 🍵" 
+"prediction": "sick"
+"explanation": "The author is wishing the other person speedy recovery from cold, suggesting that they are sick."
+}
+
+{ 
+"tweet": "Hallo, wenn euch grade die Nase und die Augen laufen seid ihr vielleicht gar nicht erkältet sondern es ist Frühling. Bitte danke. URL"
+"prediction": "general"
+"explanation": "The author is mentioning that during spring nose and eyes running is likely indication of allergy and not cold but doesn't confirm if someone is sick. Therefore, this is general category"
+}
+
+{ 
+"tweet": "Quando si rompe il termometro? Quando hai l'influenza, ovvio. 🙄"
+"prediction": "sick"
+"explanation": "The author is mentioning that his thermometer broke while he has flu, suggesting possible fever"
+}
+
+{ 
+"tweet": "@user influenza intestinale...ma è negativo, quindi o s'è sfondato di panettoni o ha esagerato con i festeggiamenti il 31" 
+"prediction": "general"
+"explanation": "The author mentions having stomach infection which is not ILI. Therefore, this tweet belongs to general category"
+}
+
+{ 
+"tweet": "chiedo scusa se sto mancando così tanto ma la mia real oltre che infognata dal lavoro, è anche a terra a causa dell’influenza del momento, non so se morire o no"
+"prediction": "sick"
+"explanation": "The author is mentioning being down with severe flu right now that makes him feel like he might die. This is sick category"
+}
+
+{ 
+"tweet": "sono senza parole raga ma ci rendiamo conto dell’influenza di questa donna URL" 
+"prediction": "general"
+"explanation": "The author is talking about influencing not that anyone is currently sick with influenza. Therefore this is general category"
+}
+
+Before making your classification, think through your explanation considering the following:
+- Are there any explicit mentions of illness, symptoms, or diagnoses?
+- Does the context suggest a recent or ongoing illness?
+- Is the tweet about someone's current health status or a past event?
+
+Once you have your classification and reasoning, return a JSON format inside output html tags with the following keys:
+<output>
+{ 
+"tweet": "The original tweet text"
+"prediction": "Your classification ('sick' or 'general')"
+"explanation": "Your reasoning for the classification"
+}
+</output>
+
+Here is the tweet: {{TWEET}}
+
+Remember, only return JSON, no additional text.
+

@@ -1,0 +1,3 @@
+MODELS: [ "google/gemma-3-4b-it", "google/gemma-3-12b-it", "google/gemma-3-27b-it", "Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen2.5-72B-Instruct", "meta-llama/Llama-3.1-7B-Instruct", "meta-llama/Meta-Llama-3.1-70B-Instruct", ]
+MAX_NEW_TOKENS: 150
+TEMPERATURE: 0.7

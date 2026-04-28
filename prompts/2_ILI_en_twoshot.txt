@@ -1,0 +1,49 @@
+Your task is to classify a tweet to identify whether there is any presence of Influenza-Like-Illness or not. Carefully read the tweet and classify it into one of two categories:
+
+1. "sick": Use this classification when there is an indication that the author or someone they mention likely has a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+2. "general": Use this classification when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+Here are some examples:
+{ 
+"tweet": "think ive got the flu😷🤢" 
+"prediction": "sick"
+"explanation": "The author thinks they have got flu and posts two emojis representing feeling sick"
+}
+
+{ 
+"tweet": "Had the flu jab  at like 5oclock and the dead arm has kicked in already 😳" 
+"prediction": "general"
+"explanation": "The author is not sick due to flu infection but rather experiencing sore arm due to getting a flu shot"
+}
+
+{ 
+"tweet": "A colleauge was sick at work yesterday and now I think I might come down with fever" 
+"prediction": "sick"
+"explanation": "The author's colleauge is sick. Also, the author thinks they might come down with fever soon"
+}
+
+{ 
+"tweet": "@user stomach flu...but it's negative, so either he overindulged in panettone or he overdid the festivities on the 31st"
+"prediction": "general"
+"explanation": "The author is experiencing stomach flu infection, not ILI or COVID-19 infection"
+}
+
+Before making your classification, think through your explanation considering the following:
+- Are there any explicit mentions of illness, symptoms, or diagnoses?
+- Does the context suggest a recent or ongoing illness?
+- Is the tweet about someone's current health status or a past event?
+
+Once you have your classification and reasoning, return a JSON format inside output html tags with the following keys:
+<output>
+{ 
+"tweet": "The original tweet text"
+"prediction": "Your classification ('sick' or 'general')"
+"explanation": "Your reasoning for the classification"
+}
+</output>
+
+Here is the tweet: {{TWEET}}
+
+Remember, only return JSON, no additional text.
+

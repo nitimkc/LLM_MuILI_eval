@@ -1,0 +1,49 @@
+Your task is to classify a tweet to identify whether there is any presence of Influenza-Like-Illness or not. Carefully read the tweet and classify it into one of two categories:
+
+1. "sick": Use this classification when there is an indication that the author or someone they mention likely has a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+2. "general": Use this classification when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection.
+
+Here are some examples:
+{ 
+"tweet": "Quando si rompe il termometro? Quando hai l'influenza, ovvio. 🙄"
+"prediction": "sick"
+"explanation": "The author is mentioning that his thermometer broke while he has flu, suggesting possible fever"
+}
+
+{ 
+"tweet": "@user influenza intestinale...ma è negativo, quindi o s'è sfondato di panettoni o ha esagerato con i festeggiamenti il 31" 
+"prediction": "general"
+"explanation": "The author mentions having stomach infection which is not ILI. Therefore, this tweet belongs to general category"
+}
+
+{ 
+"tweet": "chiedo scusa se sto mancando così tanto ma la mia real oltre che infognata dal lavoro, è anche a terra a causa dell’influenza del momento, non so se morire o no"
+"prediction": "sick"
+"explanation": "The author is mentioning being down with severe flu right now that makes him feel like he might die. This is sick category"
+}
+
+{ 
+"tweet": "sono senza parole raga ma ci rendiamo conto dell’influenza di questa donna URL" 
+"prediction": "general"
+"explanation": "The author is talking about influencing not that anyone is currently sick with influenza. Therefore this is general category"
+}
+
+Before making your classification, think through your explanation considering the following:
+- Are there any explicit mentions of illness, symptoms, or diagnoses?
+- Does the context suggest a recent or ongoing illness?
+- Is the tweet about someone's current health status or a past event?
+
+Once you have your classification and reasoning, return a JSON format inside output html tags with the following keys:
+<output>
+{ 
+"tweet": "The original tweet text"
+"prediction": "Your classification ('sick' or 'general')"
+"explanation": "Your reasoning for the classification"
+}
+</output>
+
+Here is the tweet: {{TWEET}}
+
+Remember, only return JSON, no additional text.
+

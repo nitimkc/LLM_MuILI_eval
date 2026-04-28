@@ -1,0 +1,45 @@
+### Actual classes as in annotation
+Question: Classify the tweet as "Likely ILI or COVID-19 Infection" when there is indication that the author or someone they mention likely have recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection. Classify the tweets as "Not Related to ILI or COVID-19 Infection" when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection. Also provide a reasoning behind your chosen classification category. 
+
+tweet: <think ive got the flu😷🤢>
+category: Likely ILI or COVID-19 Infection
+reasoning: This is Likely ILI or COVID-19 Infection because the author thinks he has got flu and posts two emojis representing feeling sick.
+
+tweet: <Had the flu jab  at like 5oclock and the dead arm has kicked in already 😳>
+category: Not Related to ILI or COVID-19 Infection
+reasoning: This is Not Related to ILI or COVID-19 Infection because the author is not sick due to flu infection but rather experiencing sore arm due to getting a flu shot.
+
+tweet: <A colleauge was sick at work yesterday and now I think I might come down with fever>
+category: Likely ILI or COVID-19 Infection
+reasoning: This is Likely ILI or COVID-19 Infection because the author's colleauge is sick. Also, the author is indicating that he might have caught the infection as he thinks he might get fever soon.
+
+tweet: <@user stomach flu...but it's negative, so either he overindulged in panettone or he overdid the festivities on the 31st>
+category: Not Related to ILI or COVID-19 Infection
+reasoning: This is Not Related to ILI or COVID-19 Infection because the author is experiencing stomach flu infection, not ILI or COVID-19 infection.
+
+tweet: <{text}>
+category: 
+reasoning: 
+
+### Classes simplified to sick vs general
+Question: Classify the tweet as "sick" when there is indication that the author or someone they mention likely have recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection. Classify the tweets as "general" when there is no mention of anyone having a recent or ongoing case of Influenza-Like-Illness (ILI) or COVID-19 infection. Also provide a reasoning behind your chosen classification category. 
+
+tweet: <think ive got the flu😷🤢>
+category: sick
+reasoning: This belong to sick because the author thinks he has got flu and posts two emojis representing feeling sick.
+
+tweet: <Had the flu jab  at like 5oclock and the dead arm has kicked in already 😳>
+category: general
+reasoning: This belongs to general because the author is not sick due to flu infection but rather experiencing sore arm due to getting a flu shot.
+
+tweet: <A colleauge was sick at work yesterday and now I think I might come down with fever>
+category: sick
+reasoning: This belongs to sick because the author's colleauge is sick. Also, the author is indicating that he might have caught the infection as he thinks he might get fever soon.
+
+tweet: <@user stomach flu...but it's negative, so either he overindulged in panettone or he overdid the festivities on the 31st>
+category: general
+reasoning: This belong to general because the author is experiencing stomach flu infection, not ILI or COVID-19 infection.
+
+tweet: <{text}>
+category: 
+reasoning: 
